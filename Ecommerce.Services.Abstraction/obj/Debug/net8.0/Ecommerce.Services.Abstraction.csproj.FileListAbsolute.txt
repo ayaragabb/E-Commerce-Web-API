@@ -1,0 +1,16 @@
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\bin\Debug\net8.0\Ecommerce.Services.Abstraction.deps.json
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\bin\Debug\net8.0\Ecommerce.Services.Abstraction.dll
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\bin\Debug\net8.0\Ecommerce.Services.Abstraction.pdb
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\bin\Debug\net8.0\ECommerce.Shared.dll
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\bin\Debug\net8.0\ECommerce.Shared.pdb
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.csproj.AssemblyReference.cache
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.AssemblyInfoInputs.cache
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.AssemblyInfo.cs
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.csproj.CoreCompileInputs.cache
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.sourcelink.json
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerc.56CE4A3E.Up2Date
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.dll
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\refint\Ecommerce.Services.Abstraction.dll
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\Ecommerce.Services.Abstraction.pdb
+H:\route2\.net\visual\APIProject\Ecommerce\Ecommerce.Services.Abstraction\obj\Debug\net8.0\ref\Ecommerce.Services.Abstraction.dll

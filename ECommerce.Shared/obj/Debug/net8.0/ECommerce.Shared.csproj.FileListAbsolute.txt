@@ -1,0 +1,12 @@
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\bin\Debug\net8.0\ECommerce.Shared.deps.json
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\bin\Debug\net8.0\ECommerce.Shared.dll
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\bin\Debug\net8.0\ECommerce.Shared.pdb
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.GeneratedMSBuildEditorConfig.editorconfig
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.AssemblyInfoInputs.cache
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.AssemblyInfo.cs
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.csproj.CoreCompileInputs.cache
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.sourcelink.json
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.dll
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\refint\ECommerce.Shared.dll
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ECommerce.Shared.pdb
+H:\route2\.net\visual\APIProject\Ecommerce\ECommerce.Shared\obj\Debug\net8.0\ref\ECommerce.Shared.dll
